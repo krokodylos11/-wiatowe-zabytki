@@ -1,1 +1,210 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f1eb;
+    color: #333;
+}
+
+/* Nagłówek */
+
+header {
+    background: #263b50;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+/* Menu */
+
+nav {
+    background: #172839;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e5b86b;
+}
+
+/* Główne zdjęcie */
+
+.hero {
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 130px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #d6a85c;
+    color: #172839;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #f0c77d;
+}
+
+/* Sekcja zabytków */
+
+main {
+    padding: 60px 25px;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 32px;
+    color: #263b50;
+    margin-bottom: 15px;
+}
+
+.intro {
+    margin-bottom: 35px;
+    color: #666;
+}
+
+/* Karty */
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    width: 330px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.13);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 22px;
+}
+
+.content h3 {
+    color: #263b50;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.country {
+    color: #b17c35;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.content p {
+    line-height: 1.6;
+}
+
+.fact {
+    background: #f4eee3;
+    padding: 12px;
+    margin-top: 15px;
+    border-left: 4px solid #d6a85c;
+    border-radius: 4px;
+}
+
+/* O stronie */
+
+.about {
+    background: #e5dfd3;
+    text-align: center;
+    padding: 55px 25px;
+}
+
+.about h2 {
+    color: #263b50;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Stopka */
+
+footer {
+    background: #172839;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Telefony */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 29px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
