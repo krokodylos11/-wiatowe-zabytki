@@ -15,36 +15,42 @@ body {
 header {
     background-color: #654321;
     color: white;
-    padding: 40px 20px;
+    padding: 45px 20px;
+    text-align: center;
 }
 
 header h1 {
     font-size: 40px;
     margin-bottom: 15px;
+    text-align: center;
 }
 
 header p {
     font-size: 18px;
+    text-align: center;
 }
 
 main {
     max-width: 1000px;
     margin: 30px auto;
     padding: 20px;
+    text-align: center;
 }
 
 .zabytek {
     background-color: white;
-    margin-bottom: 35px;
+    margin: 35px auto;
     padding: 25px;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
 }
 
 .zabytek h2 {
     color: #654321;
     margin-bottom: 20px;
     font-size: 27px;
+    text-align: center;
 }
 
 .zabytek img {
@@ -68,9 +74,13 @@ main {
 footer {
     background-color: #654321;
     color: white;
-    padding: 20px;
+    padding: 25px;
     margin-top: 40px;
-    font-size: 15px;
+    text-align: center;
+}
+
+footer p {
+    text-align: center;
 }
 
 @media (max-width: 600px) {
