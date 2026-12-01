@@ -44,23 +44,23 @@ header p {
     border-radius: 14px;
     padding: 12px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    transition: 0.3s;
+    transition: transform 0.3s;
 }
 
 .karta:hover {
     transform: translateY(-4px);
 }
 
-/* Wszystkie zdjęcia 70 x 70 */
+/* ZDJĘCIA 100 x 100 PIXELI */
 .karta img {
-    width: 70px !important;
-    height: 70px !important;
-    min-width: 70px;
-    max-width: 70px;
+    width: 100px !important;
+    height: 100px !important;
+    min-width: 100px;
+    max-width: 100px;
     object-fit: cover;
     display: block;
     margin: 0 auto;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
 /* Tytuły */
