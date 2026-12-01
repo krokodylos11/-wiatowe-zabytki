@@ -1,4 +1,5 @@
 
+/* CAŁA STRONA */
 * {
     margin: 0;
     padding: 0;
@@ -12,6 +13,7 @@ body {
     text-align: center;
 }
 
+/* NAGŁÓWEK */
 header {
     background: linear-gradient(90deg, #6930c3, #5390d9);
     color: white;
@@ -19,88 +21,79 @@ header {
 }
 
 header h1 {
-    font-size: 28px;
+    font-size: 26px;
     margin-bottom: 10px;
 }
 
-header p {
-    font-size: 15px;
-}
-
+/* GALERIA */
 .zabytki {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    max-width: 1000px;
-    margin: 30px auto;
+    gap: 18px;
+    max-width: 900px;
+    margin: 25px auto;
     padding: 0 15px;
 }
 
-.karta {
-    background: #fff0f6;
-    border-radius: 15px;
-    padding: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    transition: transform 0.3s;
-}
-
-.karta:hover {
-    transform: translateY(-5px);
-}
-
-
+/* POJEDYNCZA KARTA */
 .karta {
     background: #fff0f6;
     border-radius: 12px;
-    padding: 8px;
+    padding: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
+/* ZDJĘCIA - MAŁE I RÓWNE */
+.karta img {
+    width: 180px !important;
+    height: 100px !important;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* TYTUŁY */
 .karta h2 {
     color: #6930c3;
     font-size: 15px;
-    margin: 8px 0 5px;
+    margin: 10px 0 6px;
 }
 
+/* OPISY */
 .karta p {
     font-size: 12px;
     line-height: 1.4;
 }
 
-.karta h2 {
-    color: #6930c3;
-    font-size: 17px;
-    margin: 12px 0 8px;
-}
-
-.karta p {
-    font-size: 13px;
-    line-height: 1.5;
-}
-
+/* STOPKA */
 footer {
     background: #6930c3;
     color: white;
     padding: 18px;
-    margin-top: 25px;
+    margin-top: 20px;
 }
 
+/* TABLET */
 @media (max-width: 800px) {
     .zabytki {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
+/* TELEFON */
 @media (max-width: 500px) {
     .zabytki {
         grid-template-columns: 1fr;
     }
 
-    header h1 {
-        font-size: 22px;
+    .karta img {
+        width: 180px !important;
+        height: 100px !important;
     }
 
-    .karta img {
-        height: 160px;
+    header h1 {
+        font-size: 21px;
     }
 }
