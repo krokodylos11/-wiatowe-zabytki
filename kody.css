@@ -15,59 +15,68 @@ body {
 header {
     background-color: #654321;
     color: white;
-    padding: 45px 20px;
+    padding: 40px 15px;
     text-align: center;
 }
 
 header h1 {
     font-size: 40px;
-    margin-bottom: 15px;
     text-align: center;
+    margin-bottom: 15px;
 }
 
 header p {
-    font-size: 18px;
     text-align: center;
+    font-size: 18px;
 }
 
 main {
+    width: 100%;
     max-width: 1000px;
     margin: 30px auto;
-    padding: 20px;
+    padding: 15px;
     text-align: center;
 }
 
 .zabytek {
+    width: 100%;
+    margin: 30px auto;
+    padding: 25px 15px;
     background-color: white;
-    margin: 35px auto;
-    padding: 25px;
     border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
 }
 
 .zabytek h2 {
+    width: 100%;
     color: #654321;
-    margin-bottom: 20px;
     font-size: 27px;
+    margin-bottom: 20px;
     text-align: center;
 }
 
 .zabytek img {
-    width: 80%;
+    display: block;
+    width: 90%;
     max-width: 650px;
     height: 350px;
     object-fit: cover;
     border-radius: 12px;
-    display: block;
     margin: 0 auto 20px;
 }
 
 .zabytek p {
-    font-size: 17px;
-    line-height: 1.7;
+    width: 100%;
     max-width: 750px;
     margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.7;
     text-align: center;
 }
 
@@ -75,7 +84,6 @@ footer {
     background-color: #654321;
     color: white;
     padding: 25px;
-    margin-top: 40px;
     text-align: center;
 }
 
@@ -89,16 +97,16 @@ footer p {
     }
 
     .zabytek {
-        padding: 15px;
+        padding: 20px 10px;
+    }
+
+    .zabytek h2 {
+        font-size: 22px;
     }
 
     .zabytek img {
         width: 100%;
         height: 230px;
-    }
-
-    .zabytek h2 {
-        font-size: 22px;
     }
 
     .zabytek p {
