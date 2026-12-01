@@ -12,196 +12,124 @@ body {
     text-align: center;
 }
 
-/* Nagłówek */
-
 header {
-    background: linear-gradient(120deg, #073b4c, #118ab2);
-    padding: 40px 15px;
-    border-bottom: 5px solid #ffd166;
+    background-color: #123456;
+    padding: 35px 15px;
     text-align: center;
+    border-bottom: 5px solid #ffd166;
 }
 
 header h1 {
     color: #ffd166;
-    font-size: 38px;
+    font-size: 35px;
     margin-bottom: 15px;
     text-align: center;
 }
 
 header p {
-    color: white;
-    font-size: 19px;
+    font-size: 18px;
     text-align: center;
 }
 
-/* Główna część */
-
 main {
     width: 100%;
-    max-width: 1000px;
+    max-width: 950px;
     margin: 30px auto;
     padding: 15px;
     text-align: center;
 }
 
-/* Wstęp */
-
 .wstep {
-    background: linear-gradient(135deg, #4361a8, #4cc9b0);
-    padding: 30px 20px;
+    background-color: #247ba0;
+    padding: 25px;
+    border-radius: 15px;
     margin-bottom: 30px;
-    border-radius: 20px;
-    box-shadow: 0 5px 15px #00000040;
     text-align: center;
 }
 
 .wstep h2 {
-    color: #fff0a5;
-    font-size: 28px;
-    margin-bottom: 20px;
-}
-
-.wstep p {
-    max-width: 800px;
-    margin: 12px auto;
-    font-size: 17px;
-    line-height: 1.8;
+    color: #ffe08a;
+    margin-bottom: 15px;
     text-align: center;
 }
 
-/* Karty zabytków */
+.wstep p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+    text-align: center;
+}
 
 .zabytek {
-    background: linear-gradient(145deg, #fff1d6, #d9f3f0);
-    color: #17324d;
+    background-color: #fff1d6;
+    color: #243447;
     width: 100%;
-    margin: 30px auto;
     padding: 25px 15px;
-    border-radius: 20px;
+    margin: 25px auto;
+    border-radius: 15px;
     border: 3px solid #ffd166;
-    box-shadow: 0 6px 18px #00000040;
 
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     text-align: center;
-
-    transition: transform 0.3s;
 }
-
-.zabytek:hover {
-    transform: translateY(-4px);
-}
-
-/* Różne kolory kart */
 
 .zabytek:nth-child(even) {
-    background: linear-gradient(145deg, #d8f3dc, #bde0fe);
+    background-color: #d8f3dc;
 }
-
-.zabytek:nth-child(odd) {
-    background: linear-gradient(145deg, #fff1d6, #f8d7e8);
-}
-
-/* Tytuły */
 
 .zabytek h2 {
-    width: 100%;
     color: #174a68;
-    font-size: 25px;
-    margin-bottom: 20px;
+    font-size: 24px;
+    margin-bottom: 18px;
     text-align: center;
 }
-
-/* Zdjęcia */
 
 .zabytek img {
     display: block;
-    width: 85%;
-    max-width: 500px;
-    height: 280px;
+    width: 100%;
+    max-width: 420px;
+    height: 240px;
     object-fit: cover;
-    object-position: center;
-    margin: 0 auto 20px;
-    border-radius: 15px;
-    border: 4px solid white;
-    box-shadow: 0 4px 12px #00000035;
+    margin: 0 auto 18px;
+    border-radius: 12px;
+    border: 3px solid #247ba0;
 }
 
-/* Opisy */
-
 .zabytek p {
-    width: 100%;
-    max-width: 750px;
-    margin: 0 auto 15px;
-    color: #243447;
-    font-size: 17px;
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 16px;
     line-height: 1.8;
     text-align: center;
 }
 
-/* Źródła zdjęć */
-
-.zabytek a {
-    color: #075985;
-    font-size: 14px;
-    text-align: center;
-    margin-top: 5px;
-}
-
-/* Stopka */
-
 footer {
-    background: linear-gradient(120deg, #073b4c, #118ab2);
-    padding: 30px 15px;
-    margin-top: 40px;
+    background-color: #123456;
+    color: white;
+    padding: 25px;
+    margin-top: 35px;
     border-top: 5px solid #ffd166;
     text-align: center;
 }
 
-footer h2 {
-    color: #ffd166;
-    margin-bottom: 15px;
-}
-
 footer p {
-    margin: 10px auto;
+    margin: 10px;
     text-align: center;
 }
 
-/* Telefony */
-
 @media (max-width: 600px) {
-
     header h1 {
-        font-size: 29px;
-    }
-
-    header p {
-        font-size: 16px;
-    }
-
-    main {
-        padding: 10px;
-    }
-
-    .zabytek {
-        padding: 18px 12px;
-        margin: 22px auto;
+        font-size: 26px;
     }
 
     .zabytek h2 {
-        font-size: 21px;
+        font-size: 20px;
     }
 
     .zabytek img {
-        width: 100%;
-        height: 210px;
+        max-width: 100%;
+        height: 200px;
     }
-
-    .zabytek p {
-        font-size: 15px;
-    }
-
 }
