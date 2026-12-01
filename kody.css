@@ -1,4 +1,5 @@
 
+/* Ustawienia całej strony */
 * {
     margin: 0;
     padding: 0;
@@ -7,129 +8,93 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #123456, #087e8b, #7353a6);
-    color: white;
+    background: linear-gradient(135deg, #70d6ff, #c77dff, #ffafcc);
+    color: #333;
     text-align: center;
 }
 
+/* Nagłówek */
 header {
-    background-color: #123456;
-    padding: 35px 15px;
-    text-align: center;
-    border-bottom: 5px solid #ffd166;
+    background: linear-gradient(90deg, #6930c3, #5390d9);
+    color: white;
+    padding: 30px 15px;
 }
 
 header h1 {
-    color: #ffd166;
-    font-size: 35px;
-    margin-bottom: 15px;
-    text-align: center;
+    font-size: 30px;
+    margin-bottom: 12px;
 }
 
 header p {
-    font-size: 18px;
-    text-align: center;
-}
-
-main {
-    width: 100%;
-    max-width: 950px;
-    margin: 30px auto;
-    padding: 15px;
-    text-align: center;
-}
-
-.wstep {
-    background-color: #247ba0;
-    padding: 25px;
-    border-radius: 15px;
-    margin-bottom: 30px;
-    text-align: center;
-}
-
-.wstep h2 {
-    color: #ffe08a;
-    margin-bottom: 15px;
-    text-align: center;
-}
-
-.wstep p {
-    max-width: 750px;
-    margin: auto;
-    line-height: 1.7;
-    text-align: center;
-}
-
-.zabytek {
-    background-color: #fff1d6;
-    color: #243447;
-    width: 100%;
-    padding: 25px 15px;
-    margin: 25px auto;
-    border-radius: 15px;
-    border: 3px solid #ffd166;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-
-.zabytek:nth-child(even) {
-    background-color: #d8f3dc;
-}
-
-.zabytek h2 {
-    color: #174a68;
-    font-size: 24px;
-    margin-bottom: 18px;
-    text-align: center;
-}
-
-.zabytek img {
-    display: block;
-    width: 100%;
-    max-width: 420px;
-    height: 240px;
-    object-fit: cover;
-    margin: 0 auto 18px;
-    border-radius: 12px;
-    border: 3px solid #247ba0;
-}
-
-.zabytek p {
-    max-width: 700px;
-    margin: 0 auto;
     font-size: 16px;
-    line-height: 1.8;
-    text-align: center;
 }
 
+/* Karty z zabytkami */
+.zabytki {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.karta {
+    background-color: #fff0f6;
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.karta:hover {
+    transform: translateY(-7px);
+}
+
+.karta img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.karta h2 {
+    color: #6930c3;
+    font-size: 19px;
+    margin: 13px 0 10px;
+}
+
+.karta p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444;
+}
+
+/* Stopka */
 footer {
-    background-color: #123456;
+    background-color: #6930c3;
     color: white;
-    padding: 25px;
-    margin-top: 35px;
-    border-top: 5px solid #ffd166;
-    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
 }
 
 footer p {
-    margin: 10px;
-    text-align: center;
+    margin: 5px;
 }
 
+/* Wygląd na telefonach */
 @media (max-width: 600px) {
     header h1 {
-        font-size: 26px;
+        font-size: 23px;
     }
 
-    .zabytek h2 {
-        font-size: 20px;
+    .zabytki {
+        grid-template-columns: 1fr;
+        padding: 0 18px;
     }
 
-    .zabytek img {
-        max-width: 100%;
+    .karta img {
         height: 200px;
     }
 }
