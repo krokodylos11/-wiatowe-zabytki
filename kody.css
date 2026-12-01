@@ -1,5 +1,4 @@
 
-/* Ustawienia całej strony */
 * {
     margin: 0;
     padding: 0;
@@ -13,88 +12,86 @@ body {
     text-align: center;
 }
 
-/* Nagłówek */
 header {
     background: linear-gradient(90deg, #6930c3, #5390d9);
     color: white;
-    padding: 30px 15px;
+    padding: 25px 10px;
 }
 
 header h1 {
-    font-size: 30px;
-    margin-bottom: 12px;
+    font-size: 28px;
+    margin-bottom: 10px;
 }
 
 header p {
-    font-size: 16px;
+    font-size: 15px;
 }
 
-/* Karty z zabytkami */
 .zabytki {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 25px;
-    max-width: 1150px;
-    margin: 35px auto;
-    padding: 0 20px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 15px;
 }
 
 .karta {
-    background-color: #fff0f6;
-    border-radius: 18px;
-    padding: 15px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-    transition: transform 0.3s;
+    background: #fff0f6;
+    border-radius: 15px;
+    padding: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
 }
 
 .karta:hover {
-    transform: translateY(-7px);
+    transform: translateY(-5px);
 }
 
 .karta img {
     width: 100%;
-    height: 170px;
+    height: 140px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 10px;
+    display: block;
 }
 
 .karta h2 {
     color: #6930c3;
-    font-size: 19px;
-    margin: 13px 0 10px;
+    font-size: 17px;
+    margin: 12px 0 8px;
 }
 
 .karta p {
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.5;
-    color: #444;
 }
 
-/* Stopka */
 footer {
-    background-color: #6930c3;
+    background: #6930c3;
     color: white;
-    padding: 20px;
-    margin-top: 30px;
-    font-size: 14px;
+    padding: 18px;
+    margin-top: 25px;
 }
 
-footer p {
-    margin: 5px;
-}
-
-/* Wygląd na telefonach */
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 23px;
+/* Tablety */
+@media (max-width: 800px) {
+    .zabytki {
+        grid-template-columns: repeat(2, 1fr);
     }
+}
 
+/* Telefony */
+@media (max-width: 500px) {
     .zabytki {
         grid-template-columns: 1fr;
-        padding: 0 18px;
+    }
+
+    header h1 {
+        font-size: 22px;
     }
 
     .karta img {
-        height: 200px;
+        height: 160px;
     }
 }
