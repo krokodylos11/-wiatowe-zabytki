@@ -12,7 +12,6 @@ body {
     text-align: center;
 }
 
-/* Nagłówek */
 header {
     background: linear-gradient(90deg, #6930c3, #5390d9);
     color: white;
@@ -28,7 +27,6 @@ header p {
     font-size: 14px;
 }
 
-/* Galeria */
 .zabytki {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -38,7 +36,6 @@ header p {
     padding: 10px;
 }
 
-/* Karty */
 .karta {
     background: #fff0f6;
     border-radius: 14px;
@@ -51,32 +48,27 @@ header p {
     transform: translateY(-4px);
 }
 
-/* ZDJĘCIA 100 x 100 PIXELI */
+/* Wszystkie fotografie 100 x 100 */
 .karta img {
-    width: 100px !important;
-    height: 100px !important;
-    min-width: 100px;
-    max-width: 100px;
+    width: 100px;
+    height: 100px;
     object-fit: cover;
     display: block;
     margin: 0 auto;
     border-radius: 10px;
 }
 
-/* Tytuły */
 .karta h2 {
     color: #6930c3;
     font-size: 15px;
     margin: 10px 0 7px;
 }
 
-/* Opisy */
 .karta p {
     font-size: 12px;
     line-height: 1.5;
 }
 
-/* Stopka */
 footer {
     background: #6930c3;
     color: white;
@@ -84,14 +76,12 @@ footer {
     margin-top: 20px;
 }
 
-/* Tablet */
 @media (max-width: 800px) {
     .zabytki {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* Telefon */
 @media (max-width: 450px) {
     .zabytki {
         grid-template-columns: 1fr;
