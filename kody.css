@@ -1,5 +1,4 @@
 
-/* Ustawienia całej strony */
 * {
     margin: 0;
     padding: 0;
@@ -8,20 +7,19 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0eee9;
+    background-color: #f0e9df;
     color: #333;
     text-align: center;
 }
 
-/* Nagłówek */
 header {
-    background-color: #354b5e;
+    background-color: #654321;
     color: white;
     padding: 40px 20px;
 }
 
 header h1 {
-    font-size: 36px;
+    font-size: 40px;
     margin-bottom: 15px;
 }
 
@@ -29,7 +27,6 @@ header p {
     font-size: 18px;
 }
 
-/* Sekcje z zabytkami */
 main {
     max-width: 1000px;
     margin: 30px auto;
@@ -40,55 +37,58 @@ main {
     background-color: white;
     margin-bottom: 35px;
     padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
-    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 .zabytek h2 {
-    color: #354b5e;
-    font-size: 26px;
+    color: #654321;
     margin-bottom: 20px;
+    font-size: 27px;
 }
 
-/* Zdjęcia */
 .zabytek img {
     width: 80%;
     max-width: 650px;
-    height: auto;
-    border-radius: 10px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
     display: block;
     margin: 0 auto 20px;
 }
 
-/* Opisy */
 .zabytek p {
     font-size: 17px;
     line-height: 1.7;
     max-width: 750px;
     margin: 0 auto;
+    text-align: center;
 }
 
-/* Stopka */
 footer {
-    background-color: #354b5e;
+    background-color: #654321;
     color: white;
     padding: 20px;
-    margin-top: 30px;
+    margin-top: 40px;
+    font-size: 15px;
 }
 
-/* Wygląd na telefonach */
 @media (max-width: 600px) {
     header h1 {
-        font-size: 27px;
+        font-size: 30px;
     }
 
-    .zabytek h2 {
-        font-size: 21px;
+    .zabytek {
+        padding: 15px;
     }
 
     .zabytek img {
         width: 100%;
+        height: 230px;
+    }
+
+    .zabytek h2 {
+        font-size: 22px;
     }
 
     .zabytek p {
