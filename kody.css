@@ -1,5 +1,4 @@
 
-/* CAŁA STRONA */
 * {
     margin: 0;
     padding: 0;
@@ -9,91 +8,67 @@
 body {
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #70d6ff, #c77dff, #ffafcc);
-    color: #333;
     text-align: center;
+    color: #333;
 }
 
-/* NAGŁÓWEK */
 header {
-    background: linear-gradient(90deg, #6930c3, #5390d9);
+    background: #6930c3;
     color: white;
-    padding: 25px 10px;
+    padding: 20px;
 }
 
-header h1 {
-    font-size: 26px;
-    margin-bottom: 10px;
-}
-
-/* GALERIA */
 .zabytki {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-    max-width: 900px;
-    margin: 25px auto;
-    padding: 0 15px;
+    gap: 15px;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 10px;
 }
 
-/* POJEDYNCZA KARTA */
 .karta {
     background: #fff0f6;
     border-radius: 12px;
-    padding: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    padding: 8px;
+    box-shadow: 0 3px 8px #5555;
 }
 
-/* ZDJĘCIA - MAŁE I RÓWNE */
+/* BARDZO MAŁE ZDJĘCIA */
 .karta img {
-    width: 180px !important;
-    height: 100px !important;
-    max-width: 100%;
+    width: 110px !important;
+    height: 70px !important;
     object-fit: cover;
-    border-radius: 8px;
     display: block;
     margin: 0 auto;
+    border-radius: 7px;
 }
 
-/* TYTUŁY */
 .karta h2 {
+    font-size: 14px;
     color: #6930c3;
-    font-size: 15px;
-    margin: 10px 0 6px;
+    margin: 8px 0;
 }
 
-/* OPISY */
 .karta p {
-    font-size: 12px;
+    font-size: 11px;
     line-height: 1.4;
 }
 
-/* STOPKA */
 footer {
     background: #6930c3;
     color: white;
-    padding: 18px;
-    margin-top: 20px;
+    padding: 15px;
 }
 
-/* TABLET */
-@media (max-width: 800px) {
+@media (max-width: 600px) {
     .zabytki {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* TELEFON */
-@media (max-width: 500px) {
+@media (max-width: 380px) {
     .zabytki {
         grid-template-columns: 1fr;
-    }
-
-    .karta img {
-        width: 180px !important;
-        height: 100px !important;
-    }
-
-    header h1 {
-        font-size: 21px;
     }
 }
